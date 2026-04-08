@@ -1,0 +1,99 @@
+:root,
+[data-bs-theme=dark]{
+--bs-dark-rgb:0, 40, 80;    
+}
+
+/* 連結google雲端字體，提供用戶一致體驗ux */
+@import url('https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@300&family=Noto+Sans+TC:wght@100..900&display=swap');
+
+/* 利用根元素作為標籤選取器，改變整體頁面的文字大小 */
+html{font-size: 20px;}
+
+/* 統一每一個網頁的背景色 */
+body { font-family: "微軟正黑體","LXGW WenKai TC", cursive;background-color: #f0f8ff}
+
+/* 標題一級的文字大小 */
+h1{font-size: 2rem;}
+
+/* 標題二級的文字設定，選取器是標籤，影響整體 */ 
+h2{font-size: 1.8rem;font-weight: 800;color: rgb(39, 102, 229);}
+
+/* 選取器是類別，影響個別，需要手動套用 */
+.h2-custom-pink{font-size: 3rem;font-weight: 800;color: rgb(255, 0, 195);}
+
+/* 重要文字標註 */
+.text-pink{color: rgb(255, 0, 195);}
+
+/* 駝峰式命名、與其他CSS衝突 */
+.iconsTitle {
+    font-size:2rem !important; 
+    color: rgb(39, 102, 229);
+    vertical-align: text-bottom;  
+}
+
+/* 使用教的標題寺及文字大小字大小 */
+.h4-FontSize{font-size: 1.1rem;font-weight: 900;}
+
+/* 項目清單符號 */
+.list-symbol{list-style-type: circle;}
+
+/* 清單項目色彩，連帶影響清單內的文字色彩字色彩 */
+/* li{color: ;} */
+
+/* 單獨針對項目/編號櫻丹得符號色彩，優化前 */
+/* ui li::marker{
+    color: #198754 ;
+ }   */
+
+ /* ol li::marker{
+    color: #198754;
+ } */
+
+
+ /* 單獨針對項目/編號清單的符號色彩，優化後方式一 */
+/* ul li::marker, ol li::marker{
+    color: #198754;
+} */
+
+/* li::marker{color: #198754;} */
+
+
+
+/* Chatgpt:四個等級文字色彩 */
+/* 1. 灰色：中立 (Neutral) - 用於禁用狀態、背景資訊、次要說明 */
+.text-neutral {
+    color: #71717a; /* 穩重的深灰色，不具侵略性 */
+}
+
+/* 2. 黃色：注意 (Caution) - 用於預防性警告、提醒潛在風險 */
+/* 注意：純黃色在白底上很難閱讀，設計師通常會使用帶點棕/橘的「琥珀色」 */
+.text-caution {
+    color: #a16207; 
+} 
+
+/* 3. 橙色：警告 (Warning) - 用於中度危險、需要立即留意的狀態 */
+.text-warning {
+    color: #ea580c;
+}
+
+/* 4. 紅色：危險 (Danger/Stop) - 用於禁止、故障、或極其嚴重的緊急狀況 */
+.text-danger {
+    color: #be123c; /* 飽和且醒目的安全紅 */
+}
+
+.card-no-border{
+    border:none;
+    background: none;
+}
+
+/* 複合:整體套用 */
+#notes h5{
+        font-weight: 900;
+}
+
+.imgCut{
+    width: 100%;
+    height: 500px;  
+    clip:rect(0px,0px,290px,0px);
+    object-fit: cover;
+}
